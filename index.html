@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mother — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f3eee2;
+      --surface: #fbf8ef;
+      --text: #2d2a23;
+      --soft: #5e5a4e;
+      --faint: #8a8675;
+      --accent: #6f8569;
+      --divider: #d8d2c1;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      font-size: 16px;
+    }
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 60px 28px 80px;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: normal;
+      font-size: 36px;
+      letter-spacing: -0.5px;
+      margin: 0 0 6px;
+    }
+    .subtitle {
+      color: var(--faint);
+      font-size: 13px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 36px;
+    }
+    h2 {
+      font-family: Georgia, serif;
+      font-weight: normal;
+      font-size: 21px;
+      margin: 36px 0 10px;
+      color: var(--text);
+    }
+    p, li { color: var(--text); }
+    p { margin: 8px 0 14px; }
+    ul { padding-left: 22px; margin: 6px 0 18px; }
+    li { margin: 4px 0; }
+    a { color: var(--accent); }
+    .card {
+      background: var(--surface);
+      border-radius: 14px;
+      padding: 18px 22px;
+      margin: 18px 0;
+      border: 1px solid var(--divider);
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--divider);
+      color: var(--faint);
+      font-size: 13px;
+    }
+    .updated { color: var(--faint); font-size: 13px; font-style: italic; margin-bottom: 36px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <div class="subtitle">Mother</div>
+  <p class="updated">Last updated: April 20, 2026</p>
+
+  <p>
+    Mother is a private companion app for pregnancy and early parenting.
+    This page explains what we store, how we use it, and the choices you have.
+    The app is currently in private beta; this policy will be updated before
+    any wider release.
+  </p>
+
+  <h2>What we collect</h2>
+  <ul>
+    <li><strong>Account info.</strong> The email address you sign in with, plus a display name and family name you provide during onboarding.</li>
+    <li><strong>Pregnancy or birth date.</strong> A due date, or a birth date once your baby is born.</li>
+    <li><strong>Chat messages.</strong> What you type to Mother and her replies.</li>
+    <li><strong>Library items.</strong> Notes, ideas, and links you save, plus auto-generated summaries and tags.</li>
+    <li><strong>Calendar events</strong> (only if you grant access). Titles, dates, locations, and notes for events on the calendars you select. Mother classifies which events are pregnancy-related so they can surface in context.</li>
+  </ul>
+
+  <h2>What we don't collect</h2>
+  <ul>
+    <li>Analytics, ad identifiers, or third-party trackers.</li>
+    <li>Location data.</li>
+    <li>Contacts, photos, or any data outside what's listed above.</li>
+  </ul>
+
+  <h2>Where it's stored</h2>
+  <p>
+    Your data lives in a Supabase database (hosted on AWS, US region). It is
+    isolated per <em>household</em>: only members you explicitly invite can read
+    or write your household's data. Nothing is shared between households.
+  </p>
+
+  <h2>Who processes it</h2>
+  <p>Mother sends data to a small set of third-party services strictly to deliver the features of the app:</p>
+  <div class="card">
+    <ul>
+      <li><strong>Anthropic</strong> — your chat messages and saved-note text are sent to Claude models for replies, classification, and summaries. Anthropic does not use this data to train its models.</li>
+      <li><strong>OpenRouter</strong> — used only to generate embeddings of your saved notes so Mother can find them again when relevant.</li>
+      <li><strong>Supabase</strong> — database, authentication, and serverless functions.</li>
+    </ul>
+  </div>
+
+  <h2>Sharing</h2>
+  <p>
+    The only people who can see your data are members of your household
+    (you, plus anyone you invite via a code from Settings). We do not sell,
+    trade, or share your data with anyone else. We do not display ads.
+  </p>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li><strong>Export.</strong> Settings → Export as markdown. You get a zip of every saved note as plain markdown files, no lock-in.</li>
+    <li><strong>Disconnect calendar.</strong> Settings → Apple Calendar → Disconnect, at any time. Calendar data is removed from our database.</li>
+    <li><strong>Delete an item.</strong> Open any saved note or chat thread and delete it directly.</li>
+    <li><strong>Delete your account.</strong> Email the address below and we'll wipe your household's data within 30 days.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>
+    Mother is for adults navigating pregnancy and parenting. The app is not
+    directed at children under 13 and we do not knowingly collect data from
+    them.
+  </p>
+
+  <h2>Changes to this policy</h2>
+  <p>
+    If we change anything material, we'll update the date at the top of this
+    page and note the change in-app before the next release.
+  </p>
+
+  <h2>Contact</h2>
+  <p>Questions, concerns, or deletion requests: <a href="mailto:dkhenkin+mother@gmail.com">dkhenkin+mother@gmail.com</a>.</p>
+
+  <footer>
+    Mother is built and maintained by Dmitry Khenkin.
+  </footer>
+</main>
+</body>
+</html>
